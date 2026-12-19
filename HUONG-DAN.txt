@@ -1,0 +1,17 @@
+WEB BÀI TẬP KÍCH THÍCH SÓNG NÃO - CHẠY TRÊN MÁY PHÒNG ĐO
+
+1. Giải nén cả thư mục (không chạy thẳng trong file .zip).
+2. Cần Python 3: https://www.python.org/downloads/ (Windows: đánh dấu "Add python.exe to PATH").
+3. Windows: nhấp đúp Chay-Windows.bat
+   macOS/Linux: mở Terminal trong thư mục này, gõ: sh chay-mac-linux.sh
+4. Mở http://localhost:8090 bằng Chrome hoặc Edge. Cho phép cửa sổ bật lên để dùng Cửa sổ người đo.
+
+LƯU Ý
+- Không nhấp đúp index.html.
+- Lịch sử nằm trong trình duyệt, gắn với địa chỉ localhost:8090. Tải file sau mỗi buổi.
+- Phông chữ lấy từ Google Fonts; không có mạng thì web dùng phông của máy.
+- Giây 0 trong file CSV là tiếng bíp thứ ba của mốc bắt đầu, đúng lúc người đo bấm marker.
+
+THÊM BÀI MỚI
+Mở js/tasks.js, thêm một mục vào TASKS: lời hướng dẫn (text), thông số (p), các ô chỉnh được (f)
+và hàm build trả về danh sách kích thích. Thêm hình minh họa cùng mã bài vào js/thumbs.js.
